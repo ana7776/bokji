@@ -26,6 +26,7 @@ const guide = subCategoryGuides[`${category}/${subCategory}`];
   <h1>{label} 복지 체크도구</h1>
   <p class="lead">신청 전 기준을 이해하기 쉽도록 관련 계산기를 모았습니다.</p>
   {guide && <p class="guide">{guide}</p>}
+  {category === "income" && subCategory === "freelance" && <p><a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239072">국세청: 종합소득세 확정신고 안내(모두채움(환급) 안내자)</a></p>}
   <section class="section" aria-labelledby="subcategory-tools-title">
     <h2 id="subcategory-tools-title">{label} 관련 체크도구</h2>
     <div class="grid">
