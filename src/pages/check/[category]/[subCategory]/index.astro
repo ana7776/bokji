@@ -26,7 +26,21 @@ const guide = subCategoryGuides[`${category}/${subCategory}`];
   <h1>{label} 복지 체크도구</h1>
   <p class="lead">신청 전 기준을 이해하기 쉽도록 관련 계산기를 모았습니다.</p>
   {guide && <p class="guide">{guide}</p>}
-  {category === "income" && subCategory === "freelance" && <p><a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239072">국세청: 종합소득세 확정신고 안내(모두채움(환급) 안내자)</a></p>}
+  {category === "income" && subCategory === "freelance" && (
+    <section class="section" aria-labelledby="freelance-guide-title">
+      <h2 id="freelance-guide-title">프리랜서 소득 확인 순서</h2>
+      <p>3.3% 계산기는 원천징수와 실수령액을 가늠하는 도구이며, 복지 수급 여부나 소득인정액을 판정하지 않습니다.</p>
+      <ol>
+        <li>지급명세서나 계약 자료에서 지급액·원천징수액과 지급 기간을 확인하세요. 적용된 소득 유형은 지급자 또는 국세청에 확인하세요.</li>
+        <li>신청하려는 제도의 공고에서 가구 범위, 소득·재산 기준과 증빙서류를 확인하고 불명확한 항목은 담당 기관에 문의하세요.</li>
+        <li>기초생활보장은 소득평가액과 재산의 소득환산액을 합해 소득인정액을 산정합니다. 세금 차감 후 입금액과 같은 금액으로 단정할 수 없습니다.</li>
+    </ol>
+    <p>예를 들어 지급액 100만 원에 3.3% 원천징수가 적용된다면 원천징수액은 3만 3천 원, 차감 후 금액은 96만 7천 원입니다. 실제 신고·정산 결과와 복지제도에서 반영하는 금액은 별도로 확인해야 합니다.</p>
+    <p>기초생활보장 산정 기준은 <a href="https://www.mohw.go.kr/menu.es?mid=a10708010300">보건복지부 수급자 선정기준</a>을 확인하세요.</p>
+    <p><a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239072">국세청: 종합소득세 확정신고 안내(모두채움(환급) 안내자)</a></p>
+  </section>
+)}
+
   <section class="section" aria-labelledby="subcategory-tools-title">
     <h2 id="subcategory-tools-title">{label} 관련 체크도구</h2>
     <div class="grid">
